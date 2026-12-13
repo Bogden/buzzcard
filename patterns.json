@@ -1,0 +1,172 @@
+{
+ "version": 1,
+ "note": "Source of truth for the default signature set. Timings are [on, off, on, off, ...] in ms, first entry is ON. Amplitude 1..255 per ON segment. Used by Android, the web player and the future iOS app.",
+ "patterns": [
+  {
+   "id": "heartbeat",
+   "name": "Heartbeat",
+   "persona": "Your person. Lub-dub, lub-dub.",
+   "emoji": "❤️",
+   "color": "#FF4D6D",
+   "on": [
+    60,
+    150,
+    60,
+    150
+   ],
+   "off": [
+    110,
+    480,
+    110
+   ],
+   "amp": [
+    170,
+    255,
+    170,
+    255
+   ]
+  },
+  {
+   "id": "knock",
+   "name": "Knock-knock",
+   "persona": "Two knocks. The friend who just shows up.",
+   "emoji": "🚪",
+   "color": "#FFB020",
+   "on": [
+    50,
+    50
+   ],
+   "off": [
+    150
+   ],
+   "amp": [
+    255,
+    255
+   ]
+  },
+  {
+   "id": "drumroll",
+   "name": "Drumroll",
+   "persona": "Big news, every time.",
+   "emoji": "🥁",
+   "color": "#7C5CFF",
+   "on": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "off": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "amp": [
+    200,
+    200,
+    210,
+    220,
+    230,
+    240,
+    250,
+    255
+   ]
+  },
+  {
+   "id": "hug",
+   "name": "Long Hug",
+   "persona": "Mom. Always mom.",
+   "emoji": "🤗",
+   "color": "#2EC4B6",
+   "on": [
+    1100
+   ],
+   "off": [],
+   "amp": [
+    255
+   ]
+  },
+  {
+   "id": "heyyou",
+   "name": "Hey You",
+   "persona": "Short-long. A wink in Morse.",
+   "emoji": "😉",
+   "color": "#3A86FF",
+   "on": [
+    60,
+    520
+   ],
+   "off": [
+    180
+   ],
+   "amp": [
+    255,
+    230
+   ]
+  },
+  {
+   "id": "triple",
+   "name": "Triple Tap",
+   "persona": "The boss. Three even taps, no nonsense.",
+   "emoji": "💼",
+   "color": "#8D99AE",
+   "on": [
+    150,
+    150,
+    150
+   ],
+   "off": [
+    260,
+    260
+   ],
+   "amp": [
+    230,
+    230,
+    230
+   ]
+  },
+  {
+   "id": "gallop",
+   "name": "Gallop",
+   "persona": "Ba-da-BUM. Your chaos friend.",
+   "emoji": "🐎",
+   "color": "#F15BB5",
+   "on": [
+    45,
+    45,
+    320
+   ],
+   "off": [
+    70,
+    70
+   ],
+   "amp": [
+    200,
+    200,
+    255
+   ]
+  },
+  {
+   "id": "tick",
+   "name": "Tick",
+   "persona": "One crisp tap. Quiet but known.",
+   "emoji": "✨",
+   "color": "#00BBF9",
+   "on": [
+    40
+   ],
+   "off": [],
+   "amp": [
+    255
+   ]
+  }
+ ]
+}
