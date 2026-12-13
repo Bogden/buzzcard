@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Feel this buzz</title>
+<title>Whosbuzz · feel this buzz</title>
 <meta name="description" content="Someone sent you their signature buzz. Tap to feel it.">
 <meta property="og:title" content="Someone sent you a signature buzz">
 <meta property="og:description" content="Tap to feel how it buzzes when they reach you.">
-<meta name="theme-color" content="#0E0B16">
+<meta name="theme-color" content="#0B0A10">
 <style>
 /* BRAND colors: keep in sync with Ui.kt Brand */
-:root{--bg:#0E0B16;--surface:#1A1526;--text:#F5F2FF;--dim:#A79FBF;--accent:#FF4D8D;--c:#FF4D8D}
+:root{--bg:#0B0A10;--surface:#16141D;--text:#F7F4EE;--dim:#A9A3B5;--accent:#FFC145;--c:#FFC145}
 *{box-sizing:border-box}html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--text);font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;text-align:center;
@@ -23,11 +23,13 @@ h1{font-size:28px;margin:8px 0 2px;font-weight:900}
 .strip i{display:block;height:100%;border-radius:4px;background:var(--c)}
 .name{font-size:22px;font-weight:800;color:var(--c)}
 .btn{display:block;width:min(340px,92vw);margin:10px auto;padding:16px;border-radius:18px;border:0;font:700 17px system-ui;
- background:var(--accent);color:#fff;text-decoration:none}
+ background:var(--accent);color:#0B0A10;text-decoration:none}
 .btn.ghost{background:var(--surface);color:var(--text)}
 .note{color:var(--dim);font-size:12px;max-width:340px;margin:14px auto 0}
 #sw{position:absolute;opacity:0;pointer-events:none}
+.mark{font:900 20px system-ui;letter-spacing:-.8px;margin-bottom:18px;text-decoration:none;color:var(--text)}.mark b{color:var(--accent)}
 </style></head><body>
+<a class="mark" href="https://whosbuzz.com/">whos<b>buzz</b></a>
 <div id="who" class="sub">Someone sent you a buzz</div>
 <h1 id="title">Tap to feel it</h1>
 <button id="orb" aria-label="Play the buzz">💫</button>
@@ -39,9 +41,9 @@ h1{font-size:28px;margin:8px 0 2px;font-weight:900}
 <p class="note" id="note"></p>
 <label id="swl" for="sw"><input type="checkbox" switch id="sw"></label>
 <script>
-/* CONFIG: one place. Package id is a placeholder until the brand is final. */
-const CFG={app:"the app",pkg:"",play:""}; // fill pkg/play once the brand and package id are final
-const PATTERNS=[{"id":"heartbeat","name":"Heartbeat","persona":"Your person. Lub-dub, lub-dub.","emoji":"❤️","color":"#FF4D6D","on":[60,150,60,150],"off":[110,480,110],"amp":[170,255,170,255]},{"id":"knock","name":"Knock-knock","persona":"Two knocks. The friend who just shows up.","emoji":"🚪","color":"#FFB020","on":[50,50],"off":[150],"amp":[255,255]},{"id":"drumroll","name":"Drumroll","persona":"Big news, every time.","emoji":"🥁","color":"#7C5CFF","on":[30,30,30,30,30,30,30,30],"off":[50,50,50,50,50,50,50],"amp":[255,255,255,255,255,255,255,255]},{"id":"hug","name":"Long Hug","persona":"Mom. Always mom.","emoji":"🤗","color":"#2EC4B6","on":[1100],"off":[],"amp":[255]},{"id":"heyyou","name":"Hey You","persona":"Short-long. A wink in Morse.","emoji":"😉","color":"#3A86FF","on":[60,520],"off":[180],"amp":[255,255]},{"id":"triple","name":"Triple Tap","persona":"The boss. Three even taps, no nonsense.","emoji":"💼","color":"#8D99AE","on":[150,150,150],"off":[260,260],"amp":[255,255,255]},{"id":"gallop","name":"Gallop","persona":"Ba-da-BUM. Your chaos friend.","emoji":"🐎","color":"#F15BB5","on":[45,45,320],"off":[70,70],"amp":[255,255,255]},{"id":"tick","name":"Tick","persona":"One crisp tap. Quiet but known.","emoji":"✨","color":"#00BBF9","on":[40],"off":[],"amp":[255]}];
+/* CONFIG: one place (mirror of gradle.properties brand.*). */
+const CFG={app:"Whosbuzz",pkg:"com.whosbuzz.app",play:"https://play.google.com/store/apps/details?id=com.whosbuzz.app"};
+const PATTERNS=[{"id":"heartbeat","name":"Heartbeat","persona":"Your person. Lub-dub, lub-dub.","emoji":"❤️","color":"#FF4D6D","on":[60,150,60,150],"off":[110,480,110],"amp":[170,255,170,255],"pack":"core"},{"id":"knock","name":"Knock-knock","persona":"Two knocks. The friend who just shows up.","emoji":"🚪","color":"#FFB020","on":[50,50],"off":[150],"amp":[255,255],"pack":"core"},{"id":"drumroll","name":"Drumroll","persona":"Big news, every time.","emoji":"🥁","color":"#7C5CFF","on":[30,30,30,30,30,30,30,30],"off":[50,50,50,50,50,50,50],"amp":[255,255,255,255,255,255,255,255],"pack":"core"},{"id":"hug","name":"Long Hug","persona":"Mom. Always mom.","emoji":"🤗","color":"#2EC4B6","on":[1100],"off":[],"amp":[255],"pack":"core"},{"id":"heyyou","name":"Hey You","persona":"Short-long. A wink in Morse.","emoji":"😉","color":"#3A86FF","on":[60,520],"off":[180],"amp":[255,255],"pack":"core"},{"id":"triple","name":"Triple Tap","persona":"The boss. Three even taps, no nonsense.","emoji":"💼","color":"#8D99AE","on":[150,150,150],"off":[260,260],"amp":[255,255,255],"pack":"core"},{"id":"gallop","name":"Gallop","persona":"Ba-da-BUM. Your chaos friend.","emoji":"🐎","color":"#F15BB5","on":[45,45,320],"off":[70,70],"amp":[255,255,255],"pack":"core"},{"id":"tick","name":"Tick","persona":"One crisp tap. Quiet but known.","emoji":"✨","color":"#00BBF9","on":[40],"off":[],"amp":[255],"pack":"core"},{"id":"stomp","name":"Stadium Stomp","persona":"Stomp, stomp, CLAP. The whole arena knows it.","emoji":"🏟️","color":"#FF6B35","on":[120,120,320],"off":[140,300],"amp":[255,255,255],"pack":"anthems"},{"id":"curtain","name":"Curtain Call","persona":"The seven-beat knock everyone finishes.","emoji":"🎭","color":"#E9C46A","on":[60,60,60,60,60,60,120],"off":[140,40,40,140,340,140],"amp":[255,255,255,255,255,255,255],"pack":"anthems"},{"id":"clave","name":"Clave","persona":"Three, then two. Born to dance.","emoji":"💃","color":"#F72585","on":[60,60,60,60,60],"off":[260,260,360,120],"amp":[255,255,255,255,255],"pack":"anthems"},{"id":"victory","name":"Victory Clap","persona":"Clap, clap, clap-clap-clap. Game day energy.","emoji":"👏","color":"#06D6A0","on":[80,80,60,60,60],"off":[250,250,120,120],"amp":[255,255,255,255,255],"pack":"anthems"},{"id":"boomchick","name":"Boom Chick","persona":"Two deep booms and a snap.","emoji":"🎛️","color":"#9B5DE5","on":[160,160,40],"off":[100,200],"amp":[255,255,255],"pack":"anthems"},{"id":"drop","name":"The Drop","persona":"Builds, builds, then hits.","emoji":"🔊","color":"#4CC9F0","on":[40,40,40,40,40,400],"off":[200,150,100,60,40],"amp":[255,255,255,255,255,255],"pack":"anthems"},{"id":"floor","name":"Four on the Floor","persona":"Four even kicks. Club rules.","emoji":"🪩","color":"#FFD166","on":[90,90,90,90],"off":[210,210,210],"amp":[255,255,255,255],"pack":"anthems"},{"id":"backbeat","name":"Backbeat","persona":"Tiny pickup, big hit, the song kicks in.","emoji":"🎸","color":"#EF476F","on":[60,200],"off":[400],"amp":[255,255],"pack":"anthems"}];
 async function load(){return PATTERNS||(await (await fetch("patterns.json")).json()).patterns}
 function parse(list){
   const kv=Object.fromEntries(location.hash.slice(1).split("&").filter(Boolean).map(s=>{const i=s.indexOf("=");return[s.slice(0,i),decodeURIComponent(s.slice(i+1))]}));
@@ -49,7 +51,8 @@ function parse(list){
   if(!p&&kv.b&&kv.b[0]==="c"){const n=kv.b.slice(1).split(".").map(x=>Math.min(1500,Math.max(20,parseInt(x,36)||0))).slice(0,24);
     p={id:"custom",name:"Hand-tapped",persona:"Tapped out by hand. One of a kind.",emoji:"👆",color:"#FF7A00",
       on:n.filter((_,i)=>i%2==0),off:n.filter((_,i)=>i%2==1),amp:n.filter((_,i)=>i%2==0).map(()=>255)};}
-  return {p:p||list[0],to:kv.n,from:kv.f,raw:location.hash.slice(1)};
+  if(p&&kv.d&&p.id==="custom")p={...p,name:kv.d.slice(0,40),persona:"A Whosbuzz drop. Claim it, keep it, give it to someone.",emoji:"⚡"};
+  return {p:p||list[0],to:kv.n,from:kv.f,drop:kv.d,raw:location.hash.slice(1)};
 }
 const canVibe="vibrate" in navigator;
 const iOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -69,14 +72,14 @@ function play(p){
     setTimeout(()=>orb.classList.remove("on"),t+Math.max(on,70));t+=on+(p.off[i]||0)});
 }
 load().then(list=>{
-  const {p,to,from,raw}=parse(list);
+  const {p,to,from,drop,raw}=parse(list);
   document.documentElement.style.setProperty("--c",p.color);
   document.getElementById("orb").textContent=p.emoji;
   document.getElementById("pname").textContent=p.name;
   document.getElementById("persona").textContent=p.persona;
-  document.getElementById("who").textContent=from?`${from} sent you a buzz`:"Someone sent you a buzz";
+  document.getElementById("who").textContent=drop?"New Whosbuzz drop":from?`${from} sent you a buzz`:"Someone sent you a buzz";
   document.getElementById("title").textContent=to?`How ${to} feels`:"Tap to feel it";
-  document.title=`${p.emoji} ${p.name} · signature buzz`;
+  document.title=`${p.emoji} ${p.name} · Whosbuzz`;
   const total=p.on.reduce((a,b)=>a+b,0)+p.off.reduce((a,b)=>a+b,0),s=document.getElementById("strip");
   p.on.forEach((v,i)=>{const b=document.createElement("i");b.style.flex=v/total;b.style.height=(35+65*(p.amp[i]||255)/255)+"%";s.append(b);
     if(i<p.off.length){const g=document.createElement("span");g.style.flex=p.off[i]/total;s.append(g)}});

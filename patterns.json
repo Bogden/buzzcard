@@ -1,6 +1,6 @@
 {
- "version": 1,
- "note": "Source of truth for the default signature set. Timings are [on, off, on, off, ...] in ms, first entry is ON. Amplitude 1..255 per ON segment. Used by Android, the web player and the future iOS app.",
+ "version": 2,
+ "note": "Source of truth for the signature set. Timings are [on, off, on, off, ...] in ms, first entry is ON. Amplitude 1..255 per ON segment. pack: core is free, other packs are Pro. Used by Android, the web player and the future iOS app.",
  "patterns": [
   {
    "id": "heartbeat",
@@ -24,7 +24,8 @@
     255,
     170,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "knock",
@@ -42,7 +43,8 @@
    "amp": [
     255,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "drumroll",
@@ -78,7 +80,8 @@
     255,
     255,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "hug",
@@ -92,7 +95,8 @@
    "off": [],
    "amp": [
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "heyyou",
@@ -110,7 +114,8 @@
    "amp": [
     255,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "triple",
@@ -131,7 +136,8 @@
     255,
     255,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "gallop",
@@ -152,7 +158,8 @@
     255,
     255,
     255
-   ]
+   ],
+   "pack": "core"
   },
   {
    "id": "tick",
@@ -166,7 +173,217 @@
    "off": [],
    "amp": [
     255
-   ]
+   ],
+   "pack": "core"
+  },
+  {
+   "id": "stomp",
+   "name": "Stadium Stomp",
+   "persona": "Stomp, stomp, CLAP. The whole arena knows it.",
+   "emoji": "🏟️",
+   "color": "#FF6B35",
+   "on": [
+    120,
+    120,
+    320
+   ],
+   "off": [
+    140,
+    300
+   ],
+   "amp": [
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "curtain",
+   "name": "Curtain Call",
+   "persona": "The seven-beat knock everyone finishes.",
+   "emoji": "🎭",
+   "color": "#E9C46A",
+   "on": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    120
+   ],
+   "off": [
+    140,
+    40,
+    40,
+    140,
+    340,
+    140
+   ],
+   "amp": [
+    255,
+    255,
+    255,
+    255,
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "clave",
+   "name": "Clave",
+   "persona": "Three, then two. Born to dance.",
+   "emoji": "💃",
+   "color": "#F72585",
+   "on": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "off": [
+    260,
+    260,
+    360,
+    120
+   ],
+   "amp": [
+    255,
+    255,
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "victory",
+   "name": "Victory Clap",
+   "persona": "Clap, clap, clap-clap-clap. Game day energy.",
+   "emoji": "👏",
+   "color": "#06D6A0",
+   "on": [
+    80,
+    80,
+    60,
+    60,
+    60
+   ],
+   "off": [
+    250,
+    250,
+    120,
+    120
+   ],
+   "amp": [
+    255,
+    255,
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "boomchick",
+   "name": "Boom Chick",
+   "persona": "Two deep booms and a snap.",
+   "emoji": "🎛️",
+   "color": "#9B5DE5",
+   "on": [
+    160,
+    160,
+    40
+   ],
+   "off": [
+    100,
+    200
+   ],
+   "amp": [
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "drop",
+   "name": "The Drop",
+   "persona": "Builds, builds, then hits.",
+   "emoji": "🔊",
+   "color": "#4CC9F0",
+   "on": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    400
+   ],
+   "off": [
+    200,
+    150,
+    100,
+    60,
+    40
+   ],
+   "amp": [
+    255,
+    255,
+    255,
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "floor",
+   "name": "Four on the Floor",
+   "persona": "Four even kicks. Club rules.",
+   "emoji": "🪩",
+   "color": "#FFD166",
+   "on": [
+    90,
+    90,
+    90,
+    90
+   ],
+   "off": [
+    210,
+    210,
+    210
+   ],
+   "amp": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "pack": "anthems"
+  },
+  {
+   "id": "backbeat",
+   "name": "Backbeat",
+   "persona": "Tiny pickup, big hit, the song kicks in.",
+   "emoji": "🎸",
+   "color": "#EF476F",
+   "on": [
+    60,
+    200
+   ],
+   "off": [
+    400
+   ],
+   "amp": [
+    255,
+    255
+   ],
+   "pack": "anthems"
   }
  ]
 }
